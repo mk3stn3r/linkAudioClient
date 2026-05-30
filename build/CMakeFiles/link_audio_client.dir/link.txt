@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/link_audio_client.dir/link_audio_client.cpp.o -o bin/link_audio_client -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks  /opt/homebrew/lib/libportaudio.dylib -framework CoreAudio -framework CoreFoundation
